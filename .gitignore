@@ -1,0 +1,6 @@
+contacts.txt
+*.exe
+*.gch
+*.o
+a.out
+.vscode/
